@@ -10,7 +10,7 @@ public class PlayerHealth : MonoBehaviour
     [Header("Enemy Scripts")]
     EnemyState EnemyState;
 
-
+    //Start
     void Start()
     {
         Health = MaxHealth;    
